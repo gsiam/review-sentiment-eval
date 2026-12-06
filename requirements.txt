@@ -96,7 +96,7 @@ python-discovery==1.6.7
 python-dotenv==1.2.4
 pytz==2025.2
 PyYAML==6.0.3
-ragas==0.4.3
+ragas==0.4.4rc1
 regex==2026.1.15
 requests==2.34.2
 requests-toolbelt==1.0.0
